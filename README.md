@@ -63,7 +63,7 @@ O objetivo é que a pessoa consiga entender um pouco de quem está por trás do 
 
 ## Visualizar localmente
 
-Abra [`index.html`](index.html) no navegador e mantenha os recursos na estrutura do repositório. A [Trilha da Carreira](trilha-da-carreira.html) também pode ser aberta diretamente.
+Mantenha os recursos na estrutura do repositório e use a prévia HTTP descrita abaixo. A [Trilha da Carreira](trilha-da-carreira.html) também pode ser acessada pela mesma prévia.
 
 ## 📂 Estrutura
 
@@ -128,3 +128,7 @@ Fique à vontade para explorar os repositórios.
 Talvez você encontre alguma coisa útil, alguma ideia maluca ou simplesmente um experimento que comecei porque achei interessante.
 
 **Obrigado por passar por aqui.**
+
+## Prévia do IAN LAB
+
+O `index.html` atual carrega módulos JavaScript. Para testar interações, rode `python -m http.server 8000 --bind 127.0.0.1` na raiz e abra `http://127.0.0.1:8000/` em vez de abrir o arquivo com `file://`. Preserve a pasta `assets/`, que contém os scripts usados pela página.
